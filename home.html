@@ -1,17 +1,27 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
-    <!-- <meta charset="UTF-8"> -->
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <title>الرئيسية</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="whole_prog.css">
+
 </head>
+
+
 <body>
-<header>
+    <header>
         <a href="#" class="logo">Skill<span class="word">Swap</span></a>
         <nav>
-            <a href="home.html">الرئيسية</a>
+            <a href="home.html" class="active" aria-current="page">الرئيسية</a>
             <a href="marketplace.html">سوق المهارات</a>
-            <a href="leaderboard.html" class="active" aria-current="page">لوحة المتصدرين</a>
+            <a href="leaderboard.html">لوحة المتصدرين</a>
             <a href="add-skill.html">أضف مهارة</a>
             <a href="how-it-works.html">كيف يعمل النظام</a>
             <a href="profile.html">الملف الشخصي</a>
@@ -26,14 +36,14 @@
     <article id="ar1">
         <h1>مرحبًا بك في SkillSwap</h1>
         <p id="p1">منصة تبادل المهارات والخبرات حيث يمكنك مقايضة المعارف بدون حدود.<br>
-        ابدا الان واستفد من مهاراتك اليومية.</p>
+            ابدا الان واستفد من مهاراتك اليومية.</p>
 
-        <a href="add-skill.html" class="cta-button" id="begin"> ابدأ الآن واضف مهاراتك</a>
+        <a href="add-skill.html" class="cta-button"> ابدأ الآن واضف مهاراتك</a>
         <a href="marketplace.html" id="sho4">تصفح سوق المهارات</a>
     </article>
 
-    <fieldset>
-        <legend>المهارات الأكثر شيوعًا</legend>
+    <fieldset id="f1">
+        <legend id="leg">المهارات الأكثر شيوعًا</legend>
         <div class="skills-grid">
             <div class="skill-card">
                 <img src="web-development.jpg" alt="تطوير الويب">
@@ -54,30 +64,8 @@
         </div>
     </fieldset>
 
-    <fieldset>
-        <legend>المهارات المضافة حديثًا</legend>
-        <div class="skills-grid">
-            <div class="skill-card">
-                <img src="video-editing.jpg" alt="تحرير الفيديو">
-                <h3>تحرير الفيديو</h3>
-            </div>
-            <div class="skill-card">
-                <img src="language-learning.jpg" alt="تعلم اللغات">
-                <h3>تعلم اللغات</h3>
-            </div>
-            <div class="skill-card">
-                <img src="music-production.jpg" alt="إنتاج الموسيقى">
-                <h3>إنتاج الموسيقى</h3>
-            </div>
-            <div class="skill-card">
-                <img src="cooking.jpg" alt="الطبخ">
-                <h3>الطبخ</h3>
-            </div>
-        </div>
-    </fieldset>
-
-    <feildset>
-        <legend>المهارات الأكثر طلبًا</legend>
+    <fieldset id="f1">
+        <legend id="leg">المهارات الأكثر طلبًا</legend>
         <div class="skills-grid">
             <div class="skill-card">
                 <img src="data-science.jpg" alt="علوم البيانات">
@@ -96,15 +84,21 @@
                 <h3>إدارة المشاريع</h3>
             </div>
         </div>
-    </feildset>
+    </fieldset>
 
-    <fieldset>
-        <legend>معا نتعلم ونتبادل الخبرات</legend>
-        <p>انضم إلى مجتمعنا وابدأ في تبادل المهارات والخبرات مع الآخرين. سواء كنت تبحث عن تعلم مهارة جديدة أو ترغب في مشاركة معرفتك، SkillSwap هو المكان المثالي لك.</p>
+    <fieldset class="about-box">
+        <legend>معًا نتعلم ونتبادل الخبرات</legend>
 
-       <img src="meet.jpg" alt="تطوير المهارات">
-       <p>تواصل مع محترفين في مجالات مختلفة، وشارك في ورش عمل، واستفد من تجارب الآخرين. نحن هنا لدعمك في رحلتك التعليمية.</p>
+        <div class="about-content">
+            <div class="about-text">
+                <p>انضم إلى مجتمعنا وابدأ في تبادل المهارات والخبرات مع الآخرين. سواء كنت تبحث عن تعلم مهارة جديدة أو
+                    ترغب في مشاركة معرفتك، SkillSwap هو المكان المثالي لك.</p>
+                <p>تواصل مع محترفين في مجالات مختلفة، وشارك في ورش عمل، واستفد من تجارب الآخرين. نحن هنا لدعمك في رحلتك
+                    التعليمية.</p>
+            </div>
 
+            <img src="meet.jpg" alt="تطوير المهارات">
+        </div>
     </fieldset>
 
 
@@ -118,4 +112,5 @@
         </div>
     </footer>
 </body>
+
 </html>

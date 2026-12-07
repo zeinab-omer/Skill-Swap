@@ -2,97 +2,20 @@
     box-sizing: border-box;
 }
 
-body {
-    background-color: #FFFFFF;
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    font-family: "Tajawal", "Segoe UI", Tahoma, sans-serif;
-    color: #0f172a;
-}
-
-header {
-    background-color: #0f172a;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 20px 40px;
-}
-
-    header div {
-        display: flex;
-        gap: 12px;
-    }
-
-.logo {
-    color: #ffffff;
-    font-size: 28px;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-    .logo .word {
-        color: #22c55e;
-    }
-
-nav {
-    display: flex;
-    gap: 24px;
-}
-
-    nav a {
-        text-decoration: none;
-        color: #FFFFFF;
-    }
-
-        nav a.active {
-            color: #22c55e;
-        }
-
-.start {
-    background-color: #FFFFFF;
-    color: #0f172a;
-    border: none;
-}
-
-.sign {
-    background-color: transparent;
-    border: 1px solid #FFFFFF;
-    color: #FFFFFF;
-}
-
-button {
-    padding: 10px 20px;
-    border-radius: 6px;
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 16px;
-}
-
-main {
-    flex: 1;
-}
-
-    main > div {
-        padding: 24px 0;
-    }
-
-
 section {
     background-color: #e9eef3;
     padding: 24px 0;
     text-align: center;
 }
 
-    section h1,
-    section p {
-        margin: 0;
-    }
+section h1,
+section p {
+    margin: 0;
+}
 
-    section p {
-        margin-top: 8px;
-    }
+section p {
+    margin-top: 8px;
+}
 
 table {
     width: 80%;
@@ -112,8 +35,6 @@ thead {
 }
 
 
-
-
 td img {
     width: 32px;
     height: 32px;
@@ -127,11 +48,10 @@ td {
     text-align: center;
 }
 
-    td:nth-child(2),
-    th:nth-child(2) {
-        text-align: start;
-    }
-
+td:nth-child(2),
+th:nth-child(2) {
+    text-align: start;
+}
 
 
 tbody tr:nth-child(even) {
@@ -151,40 +71,3 @@ tbody tr:last-child td {
     align-items: center;
     gap: 10px;
 }
-
-footer {
-    background-color: #0f172a;
-    color: #ffffff;
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    padding: 70px 210px;
-}
-
-
-    footer p {
-        grid-column: 2;
-        margin: 0;
-    }
-
-    footer div {
-        grid-column: 3;
-        grid-row: 1;
-        display: flex;
-        gap: 16px;
-        justify-self: end;
-    }
-
-
-
-
-    footer a {
-        color: #94a3b8;
-        text-decoration: none;
-        font-size: 18px;
-    }
-
-
-        footer a:hover {
-            color: #ffffff;
-        }
