@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head class="navbar">
+    <link rel="stylesheet" href="add-skill.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أضف مهارة</title>
+</head>
+<body>
+    <section class="main-topic-part">
+        <h1>أضف مهارتك وابدأ في كسب الساعات</h1>
+    <p>شارك معرفتك مع الآخرين  واحصل علي ساعات مجانية لتعلم مهارات جديدة</p>
+    </section>
+    <main class="page-container">
+        <div class="form-card">
+            <h2>بيانات المهارة الجديدة </h2>
+            <form class="skill-form">
+                <div class="form-item">
+                    <label for="skill-name">اسم المهارة:</label>
+                    <input 
+                    type="text"
+                     id="skill-name"
+                    required 
+                    placeholder="مثال:أساسيات لغة HTML,CSS"
+                    name="skill-name" 
+                    autofocus >
+                </div>
+                <div class="form-item">
+                    <label for="skill-category">المجال:</label>
+                    <select id="skill-category" name="skill-category">
+                        <option selectesd value="programming">البرمجة وتطوير الويب</option>
+                        <option value="design">التصميم الجرافيكي وصناعة المحتوي</option>
+                        <option value="marketing">التسويق الرقمي وإدارة الأعمال</option>
+                        <optgroup label="--الترجمة واللغات--">
+                            <option value="lang-ar">اللغة العربية</option>
+                            <option value="lang-en">اللغة الإنجليزية</option>
+                            <option value="lang-fr">اللغة الفرنسية</option>
+                            <option value="lang-de">الغةالألمانية </option>
+                            <option value="lang-es">اللغة الأسبانية</option>
+                        </optgroup>
+                        <optgroup label="--التعليم و التدريب--">
+                        <option value="edu-tutoring">دروس خصوصية ومواد دراسية</option>
+                        <option value="edu-exam-prep">التحضير للامتحانات والاختبارات</option>
+                        <option value="edu-study-skills">مهارة المذاكرة وتنظيم الوقت</option>
+                        <option value="edu-soft-skills">مهارة التواصل والعرض</option>
+                        <option value="edu-cv-interviews">السيرة الذاتية وتحضير المقابلات</option>
+                        </optgroup>
+
+                    </select>
+                </div>
+                <div class="form-item">
+                    <label for="description">وصف المهارة:</label>
+                    <textarea
+                     id="description"
+                      name="description"
+                       rows="6"
+                       maxlength="329"
+                       placeholder="اكتب بالتفصيل ماذا سيتعلم الطالب منك في هذه الساعة ..."></textarea>
+                </div>
+                <div class="form-item">
+                    <label for="skill-level">مستوي الخبرة:</label>
+                    <select name="skill-level" id="skill-level">
+                    <option value="beginner">مبتدئ</option>
+                    <option selected value="intermediate">متوسط</option>
+                    <option value="advanced">متقدم</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">نشر المهارة</button>
+            </form>
+        </div>
+    </main>
+    <!-- <footer class="footer">
+        <div class="footer-content">
+            <p class="copyright">.<span class="footer-logo">SkillSwap</span> 2026 © جميع الحقوق محفوظة </p>
+        </div>
+    </footer> -->
+</body>
+</html>
