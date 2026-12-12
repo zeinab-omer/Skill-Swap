@@ -1,0 +1,133 @@
+body{
+    margin: 0;
+}
+.frist_box{
+   background-color: rgb(235, 232, 232); 
+   width: 100%;
+   box-sizing: border-box;
+   padding-right: 80px;
+   padding-top: 2px;
+   padding-bottom: .5px;
+}
+.frist_box h1{
+    margin-bottom: 5px;
+    color: rgb(6, 6, 75);
+
+}
+.frist_box p{
+
+    margin-top: 0;
+
+}
+.skill_box{
+    display: flex;
+    width: 60%;
+    margin: 30px auto;
+    background-color: white;
+    border-width: 1px ;
+    border-color: #ddd;
+    border-style: solid;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px #ccc;
+    text-align: right;
+    padding-right: 20px;
+    
+justify-content: space-between;
+    align-items: center;
+}
+.skill_box h3 {
+    color: rgb(11, 131, 216);
+
+}
+
+ .skill_box button{
+    background-color: rgb(11, 215, 11);
+    color: white;
+    border: none;
+    padding :5px ;
+    margin-left: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+} 
+
+
+
+
+
+.skill_box2{
+    display: flex;
+    width: 60%;
+    margin: 30px auto;
+    background-color: white;
+    border-width: 1px ;
+    border-color: #ddd;
+    border-style: solid;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px #ccc;
+    text-align: right;
+    padding-right: 20px;
+    
+justify-content: space-between;
+    align-items: center;
+}
+.skill_box2 h3 {
+    color: rgb(11, 131, 216);
+
+}
+
+ .skill_box2 button{
+    background-color: rgb(11, 215, 11);
+    color: white;
+    border: none;
+    padding :5px ;
+    margin-left: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+} 
+
+.skill_box3{
+    display: flex;
+    width: 60%;
+    margin: 30px auto;
+    background-color: white;
+    border-width: 1px ;
+    border-color: #ddd;
+    border-style: solid;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px #ccc;
+    text-align: right;
+    padding-right: 20px;
+    
+justify-content: space-between;
+    align-items: center;
+}
+.skill_box3 h3 {
+    color: rgb(11, 131, 216);
+
+}
+
+ .skill_box3 button{
+    background-color: rgb(11, 215, 11);
+    color: white;
+    border: none;
+    padding :5px ;
+    margin-left: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+} 
+ .site-footer{
+    background-color: rgb(0, 0, 48);
+    color: white;
+    padding-bottom: 70px;
+    padding-top: 20px;
+    text-align: center;
+    
+    
+}
+ .site-footer{
+    background-color: #162230;
+    color: #ffffff;
+    text-align:  center;
+    padding: 16px 24 px;
+    
+ }
