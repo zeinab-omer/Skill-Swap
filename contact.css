@@ -100,11 +100,3 @@ input[type="submit"] {
 input[type="submit"]:hover {
     background: #0565ad;
 }
-
-
-.footer {
-    background: #1c293f;
-    color: white;
-    text-align: center;
-    padding: 11px;
-}
