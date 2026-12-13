@@ -6,44 +6,6 @@ body {
     direction: rtl;
 }
 
-header {
-    background-color: rgb(27, 38, 59);
-    color: white;
-    padding: 15px 50px;
-    overflow: hidden;
-}
-
-.logo {
-    float: right;
-    font-size: 22px;
-    font-weight: bold;
-    margin-top: 5px;
-}
-
-.logo span {
-    color: rgb(40, 167, 69);
-}
-
-nav {
-    float: right;
-    margin-right: 120px;
-    margin-top: 8px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 25px;
-    font-size: 15px;
-    padding-bottom: 5px;
-}
-
-nav a:hover,
-nav a.active {
-    color: rgb(40, 167, 69);
-    border-bottom: 2px solid rgb(40, 167, 69);
-}
-
 .auth-buttons {
     float: left;
 }
@@ -126,29 +88,4 @@ nav a.active {
     color: black;
     line-height: 1.9;
     font-size: 16px;
-}
-
-footer {
-    background-color: rgb(27, 38, 59);
-    color: white;
-    padding: 15px 50px;
-    overflow: hidden;
-    font-size: 13px;
-}
-
-.footer-right {
-    float: right;
-}
-
-.footer-left {
-    float: left;
-}
-
-.footer-left a {
-    color: #ccc;
-    text-decoration: none;
-}
-
-.footer-left a:hover {
-    color: white;
 }
