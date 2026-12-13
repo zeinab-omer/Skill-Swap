@@ -1,0 +1,152 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(244, 246, 249);
+    direction: rtl;
+}
+
+header {
+    background-color: rgb(27, 38, 59);
+    color: white;
+    padding: 15px 50px;
+    overflow: hidden;
+}
+
+.logo {
+    float: right;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.logo span {
+    color: rgb(40, 167, 69);
+}
+
+nav {
+    float: right;
+    margin-right: 120px;
+    margin-top: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+    padding-bottom: 5px;
+}
+
+nav a:hover, nav a.active {
+    color: rgb(40, 167, 69);
+    border-bottom: 2px solid rgb(40, 167, 69);
+}
+
+.auth-buttons {
+    float: left;
+}
+
+.btn-outline {
+    color: white;
+    border: 1px solid #8892b0;
+    padding: 8px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 10px;
+    display: inline-block;
+}
+
+.btn-outline:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.btn-green {
+    background-color: rgb(40, 167, 69);
+    color: white;
+    padding: 9px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn-green:hover {
+    background-color: rgb(33, 136, 56);
+}
+
+.hero-section {
+    background-color: rgb(232, 236, 241);
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.hero-section h1 {
+    color: rgb(27, 38, 59);
+    font-size: 32px;
+    margin: 0 0 10px 0;
+}
+
+.hero-section p {
+    color: #333;
+    font-size: 16px;
+    margin: 0;
+}
+
+.content-container {
+    max-width: 850px;
+    margin: 35px auto 80px auto;
+    padding: 0 20px;
+}
+
+.info-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    padding: 25px 35px;
+    margin-bottom: 25px;
+    text-align: right;
+}
+
+.info-card h2 {
+    color: rgb(11, 131, 216);
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.info-card ol, .info-card ul {
+    margin: 0;
+    padding-right: 20px;
+    color: black;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+footer {
+    background-color: rgb(27, 38, 59);
+    color: white;
+    padding: 15px 50px;
+    overflow: hidden;
+    font-size: 13px;
+}
+
+.footer-right {
+    float: right;
+}
+
+.footer-left {
+    float: left;
+}
+
+.footer-left a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-left a:hover {
+    color: white;
+}
