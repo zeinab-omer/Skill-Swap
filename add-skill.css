@@ -1,62 +1,61 @@
-*
-{
+* {
     direction: rtl;
     /* stops padding and border from messing up the size */
-box-sizing:border-box;
+    box-sizing: border-box;
 }
-section
-{
+
+section {
     text-align: center;
-    margin: 36px 0 ;
+    margin: 36px 0;
     padding: 0 16px;
 }
-section h1
-{
+
+section h1 {
     font-size: 32px;
     font-weight: 700;
     color: #111827;
 }
-section p
-{
+
+section p {
     font-size: 18px;
     /* color: #6b7280; */
 }
-.page-container
-{
+
+.page-container {
     max-width: 620px;
-    margin:  0 auto 48px;
+    margin: 0 auto 48px;
     padding: 0 16px;
 }
-.form-card
-{
+
+.form-card {
     background-color: #ffffff;
     border-radius: 12px;
     padding: 28px;
     box-shadow: 0 4px 16px rgb(0 0 0 / 0.6);
 }
-.form-card h2
-{
+
+.form-card h2 {
     font-size: 25px;
     font-weight: 700;
     color: #567ed4;
     text-align: center;
 }
-.form-item
-{
+
+.form-item {
     margin-bottom: 20px;
 }
-.form-item label
-{
+
+.form-item label {
     display: block;
     font-size: 20px;
     font-weight: 600;
     color: #374151;
-    margin-bottom: 6px ;
+    margin-bottom: 6px;
 }
+
 .form-item input,
 .form-item select,
-.form-item textarea
-{
+.form-item textarea {
     width: 100%;
     padding: 10px 14px;
     border: 1px solid #6b7280;
@@ -66,14 +65,14 @@ section p
     color: #111827;
     outline: none;
 }
-.form-item textarea
-{
+
+.form-item textarea {
     min-height: 110px;
     max-height: 250px;
     resize: none;
 }
-.submit-btn
-{
+
+.submit-btn {
     width: 100%;
     padding: 12px;
     background-color: #15803d;
@@ -86,8 +85,7 @@ section p
     cursor: pointer;
     margin-top: 8px;
 }
-.form-item select
-{
+
+.form-item select {
     cursor: pointer;
 }
-

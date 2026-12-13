@@ -38,7 +38,8 @@ nav a {
     padding-bottom: 5px;
 }
 
-nav a:hover, nav a.active {
+nav a:hover,
+nav a.active {
     color: rgb(40, 167, 69);
     border-bottom: 2px solid rgb(40, 167, 69);
 }
@@ -118,7 +119,8 @@ nav a:hover, nav a.active {
     margin-bottom: 15px;
 }
 
-.info-card ol, .info-card ul {
+.info-card ol,
+.info-card ul {
     margin: 0;
     padding-right: 20px;
     color: black;

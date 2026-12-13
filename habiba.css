@@ -1,41 +1,48 @@
-body{
-    margin:0;
-    padding:0;
+body {
+    margin: 0;
+    padding: 0;
     font-family: Arial, Helvetica, sans-serif;
-background-color: rgb(244,246, 249);
+    background-color: rgb(244, 246, 249);
     direction: rtl;
 }
-header{
-    background-color: rgb(27,38,58);
+
+header {
+    background-color: rgb(27, 38, 58);
     color: white;
     padding: 15px 50px;
-    overflow:hidden;
+    overflow: hidden;
 }
-.logo{
+
+.logo {
     font-size: 26px;
     font-weight: bold;
-    color: rgb(40,167,69);
+    color: rgb(40, 167, 69);
     float: right;
 }
-nav{
+
+nav {
     float: left;
     margin-top: 5px;
 }
-nav a{
+
+nav a {
     color: white;
     text-decoration: none;
     margin-right: 20px;
     font-size: 16px;
     padding-bottom: 5px;
 }
-nav a:hover{
-    color: rgb(40,167,69);   
+
+nav a:hover {
+    color: rgb(40, 167, 69);
 }
-nav a.active{
+
+nav a.active {
     border-bottom: 2px solid white;
     font-weight: bold;
 }
-#main-title{
+
+#main-title {
     width: 88%;
     max-width: 960px;
     text-align: right;
@@ -43,39 +50,44 @@ nav a.active{
     font-size: 32px;
     margin: 40px auto 10px auto;
 }
-#sub-title{
+
+#sub-title {
     width: 88%;
     max-width: 960px;
     text-align: right;
-    font-size:16px;
+    font-size: 16px;
     color: black;
-    margin:0 auto 35px auto;
+    margin: 0 auto 35px auto;
 }
-.card{
+
+.card {
     background-color: white;
     border: 1px solid #ccc;
     border-radius: 10px;
     padding: 25px 30px;
     width: 80%;
     max-width: 800px;
-    margin:0 auto 20px auto;
+    margin: 0 auto 20px auto;
     overflow: hidden;
 }
-.card h2{
-    color:rgb(30,96,145);
+
+.card h2 {
+    color: rgb(30, 96, 145);
     margin-top: 0px;
     margin-bottom: 10px;
     font-size: 16px;
 }
-.card p{
+
+.card p {
     color: #333;
-    margin:5px 0;
+    margin: 5px 0;
     font-size: 16px;
 }
-.but{
-    background-color: rgb(40,167,69);
+
+.but {
+    background-color: rgb(40, 167, 69);
     color: white;
-    border:none;
+    border: none;
     padding: 12px 24px;
     border-radius: 6px;
     font-size: 16px;
@@ -85,22 +97,25 @@ nav a.active{
     float: left;
     margin-top: 15px;
 }
-.but:hover{
-background-color: #218838;
+
+.but:hover {
+    background-color: #218838;
 }
-.activity-box{
-    border:1px solid #bbb;
+
+.activity-box {
+    border: 1px solid #bbb;
     border-radius: 6px;
-    padding:15px;
+    padding: 15px;
     text-align: center;
     font-size: 17px;
     color: #222;
     background-color: #fafafa;
     margin-top: 15px;
 }
-footer{
+
+footer {
     background-color: #1b263b;
-    color:white;
+    color: white;
     text-align: center;
     padding: 15px;
     font-size: 14px;

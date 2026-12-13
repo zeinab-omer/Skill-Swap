@@ -3,34 +3,41 @@
   padding: 12px 20px;
   text-align: center;
 }
+
 #ar1 h1 {
   margin: 0 0 4px 0;
   font-size: 22px;
-  color:#0f172a
+  color: #0f172a
 }
+
 #ar1 #p1 {
   margin: 0 0 10px 0;
   font-size: 14px;
   line-height: 1.4;
-  color:#334155;
+  color: #334155;
 }
-.cta-button, #sho4 {
+
+.cta-button,
+#sho4 {
   display: inline-block;
   text-decoration: none;
   border-radius: 6px;
   padding: 6px 16px;
   font-size: 13px;
   font-weight: 700;
-  margin:0 5px;
+  margin: 0 5px;
 }
+
 .cta-button {
   background-color: #0c7b31;
-  color:#f7f5f5
+  color: #f7f5f5
 }
+
 #sho4 {
   background-color: #2d08d3;
   color: #f7f5f5;
 }
+
 #f1 {
   width: 92%;
   max-width: 1150px;
@@ -40,17 +47,20 @@
   border: 1.5px solid #4b4d4f;
   border-radius: 8px;
 }
+
 #leg {
   color: black;
   font-size: 14px;
   font-weight: bold;
   padding: 0 8px;
 }
+
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 12px;
 }
+
 .skill-card {
   background-color: #fff;
   border: 1px solid #ddd;
@@ -59,6 +69,7 @@
   padding: 6px;
   text-align: center;
 }
+
 .skill-card img {
   width: 100%;
   height: 68px;
@@ -66,11 +77,13 @@
   display: block;
   border-radius: 6px;
 }
+
 .skill-card h3 {
   margin: 5px 0 0 0;
   font-size: 13px;
   color: #0f172a;
 }
+
 .about-box {
   border-radius: 8px;
   width: 92%;
@@ -105,9 +118,11 @@
   color: #333;
   margin: 0 0 4px 0;
 }
-.about-text p:last-child{
+
+.about-text p:last-child {
   margin-bottom: 0;
 }
+
 .about-content img {
   width: 130px;
   height: 70px;
@@ -116,7 +131,9 @@
 }
 
 @media (max-width: 768px) {
-  #f1, .about-box {
+
+  #f1,
+  .about-box {
     grid-template-columns: repeat(2, 1fr);
   }
 
